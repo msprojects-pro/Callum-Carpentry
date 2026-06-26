@@ -1,0 +1,6 @@
+{
+  "name": "CallumCarpentry",
+  "description": "Premium carpentry and building services based in Newcastle upon Tyne & North East UK.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
